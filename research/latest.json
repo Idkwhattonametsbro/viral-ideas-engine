@@ -2,109 +2,109 @@
   "date": "2026-11-29",
   "top": [
     {
-      "source": "HackerNews",
-      "title": "Silently degrading the model's capabilities is sabotage",
-      "points": 869,
-      "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
-      "score": 5.6
-    },
-    {
       "source": "GitHub",
       "title": "erkamyaman/rust-anything - Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with Typ",
-      "points": 11332,
+      "points": 11536,
       "url": "https://github.com/erkamyaman/rust-anything",
       "score": 5.6
     },
     {
       "source": "GitHub",
-      "title": "xcl-dev/xcl - Xbox Series compatibility layer for Windows - runs console game code natively, reimplements the cons",
-      "points": 8827,
-      "url": "https://github.com/xcl-dev/xcl",
-      "score": 5.6
-    },
-    {
-      "source": "GitHub",
       "title": "trustno1-coder/VIctory-NVIDIA - VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with DLS",
-      "points": 7917,
+      "points": 9179,
       "url": "https://github.com/trustno1-coder/VIctory-NVIDIA",
       "score": 5.6
     },
     {
       "source": "GitHub",
+      "title": "xcl-dev/xcl - Xbox Series compatibility layer for Windows - runs console game code natively, reimplements the cons",
+      "points": 8866,
+      "url": "https://github.com/xcl-dev/xcl",
+      "score": 5.6
+    },
+    {
+      "source": "GitHub",
       "title": "EL4CTEO/fast-anything - Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with",
-      "points": 4797,
+      "points": 4885,
       "url": "https://github.com/EL4CTEO/fast-anything",
       "score": 5.6
     },
     {
-      "source": "HackerNews",
-      "title": "Gmail \"Send as\" ends January 2027",
-      "points": 458,
-      "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
-      "score": 4.69
+      "source": "GitHub",
+      "title": "alesha-pro/llm.asm - Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with",
+      "points": 3656,
+      "url": "https://github.com/alesha-pro/llm.asm",
+      "score": 5.6
     },
     {
       "source": "HackerNews",
-      "title": "Computer Disease (2020)",
-      "points": 243,
-      "url": "https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/",
+      "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+      "points": 551,
+      "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+      "score": 4.93
+    },
+    {
+      "source": "HackerNews",
+      "title": "Why I can't sell you a €1 email inbox",
+      "points": 490,
+      "url": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
+      "score": 4.78
+    },
+    {
+      "source": "HackerNews",
+      "title": "Your family should have a shared two-factor authentication code",
+      "points": 296,
+      "url": "https://shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authentication-code/",
+      "score": 4.2
+    },
+    {
+      "source": "HackerNews",
+      "title": "Nvidia Seeded Pirated Books and Shared Them with Adobe, Authors Allege",
+      "points": 244,
+      "url": "https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/",
       "score": 4.0
     },
     {
       "source": "HackerNews",
-      "title": "Optimizing Rustc's next trait solver",
-      "points": 148,
-      "url": "https://donsz.nl/blog/optimizing-rustcs-next-trait-solver",
-      "score": 3.57
+      "title": "If you want failover to work well, use it often",
+      "points": 207,
+      "url": "https://bencane.com/posts/2026-11-25-failover-often/",
+      "score": 3.85
     },
     {
       "source": "HackerNews",
-      "title": "Audible removes download option for purchased audiobooks",
-      "points": 1362,
-      "url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
-      "score": 3.5
+      "title": "Get a Cable Modem Go to Jail (1999)",
+      "points": 178,
+      "url": "http://telecom.csail.mit.edu/judy-sammel.html",
+      "score": 3.72
     },
     {
       "source": "GitHub",
       "title": "Marvisak/VIctory - An attempt at running GTA VI on PC",
-      "points": 14254,
+      "points": 14372,
       "url": "https://github.com/Marvisak/VIctory",
       "score": 3.5
     },
     {
       "source": "GitHub",
       "title": "4lwayz/portwatch-vi - Does GTA VI run on PC yet? A live tracker of community recompilation and emulation efforts, updated",
-      "points": 7439,
+      "points": 7640,
       "url": "https://github.com/4lwayz/portwatch-vi",
       "score": 3.5
     },
     {
       "source": "GitHub",
       "title": "AFK-surf/xnulinux - XNU as a loadable kernel module inside Linux (macOS personality for arm64 Linux)",
-      "points": 4704,
+      "points": 4753,
       "url": "https://github.com/AFK-surf/xnulinux",
       "score": 3.5
     },
     {
-      "source": "GitHub",
-      "title": "ProjectLeonida/mandy - A continuation of Leonida, the Xbox > PC port interface for GTA VI",
-      "points": 3412,
-      "url": "https://github.com/ProjectLeonida/mandy",
-      "score": 3.5
-    },
-    {
       "source": "HackerNews",
-      "title": "Show HN: Archive95, an independent archive of the early web",
-      "points": 122,
-      "url": "https://archive95.net/",
-      "score": 3.42
-    },
-    {
-      "source": "HackerNews",
-      "title": "'Enormous fear': Scientist shares arrest by ICE despite pristine paper trail",
-      "points": 119,
-      "url": "https://www.science.org/content/article/enormous-fear-scientist-shares-arrest-ice-despite-pristine-paper-trail",
-      "score": 3.4
+      "title": "Attention Kmart shoppers – music played over the store PA",
+      "points": 480,
+      "url": "https://www.attentionshoppers.net/",
+      "score": 2.97
     }
   ],
   "count": 32
