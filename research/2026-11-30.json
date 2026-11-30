@@ -1,0 +1,111 @@
+{
+  "date": "2026-11-30",
+  "top": [
+    {
+      "source": "HackerNews",
+      "title": "Why I can't sell you a €1 email inbox",
+      "points": 906,
+      "url": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
+      "score": 5.6
+    },
+    {
+      "source": "GitHub",
+      "title": "trustno1-coder/VIctory-NVIDIA - VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with DLS",
+      "points": 10247,
+      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA",
+      "score": 5.6
+    },
+    {
+      "source": "GitHub",
+      "title": "xcl-dev/xcl - Xbox Series compatibility layer for Windows - runs console game code natively, reimplements the cons",
+      "points": 8902,
+      "url": "https://github.com/xcl-dev/xcl",
+      "score": 5.6
+    },
+    {
+      "source": "GitHub",
+      "title": "EL4CTEO/fast-anything - Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with",
+      "points": 5043,
+      "url": "https://github.com/EL4CTEO/fast-anything",
+      "score": 5.6
+    },
+    {
+      "source": "GitHub",
+      "title": "nexu-io/opengame - The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Cla",
+      "points": 3982,
+      "url": "https://github.com/nexu-io/opengame",
+      "score": 5.6
+    },
+    {
+      "source": "GitHub",
+      "title": "alesha-pro/llm.asm - Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with",
+      "points": 3969,
+      "url": "https://github.com/alesha-pro/llm.asm",
+      "score": 5.6
+    },
+    {
+      "source": "HackerNews",
+      "title": "Banned from Google?",
+      "points": 707,
+      "url": "https://bannedfromgoogle.com/",
+      "score": 5.28
+    },
+    {
+      "source": "HackerNews",
+      "title": "If you want failover to work well, use it often",
+      "points": 462,
+      "url": "https://bencane.com/posts/2026-11-25-failover-often/",
+      "score": 4.7
+    },
+    {
+      "source": "HackerNews",
+      "title": "Ask HN: Apple suspended my dev account 69 days ago and no human will respond",
+      "points": 412,
+      "url": "https://news.ycombinator.com/item?id=50697631",
+      "score": 4.56
+    },
+    {
+      "source": "HackerNews",
+      "title": "Nearly 2B credentials exposed in a publicly accessible database",
+      "points": 271,
+      "url": "https://www.expressvpn.com/research/2billion-credentials-exposed",
+      "score": 4.11
+    },
+    {
+      "source": "GitHub",
+      "title": "Marvisak/VIctory - An attempt at running GTA VI on PC",
+      "points": 14526,
+      "url": "https://github.com/Marvisak/VIctory",
+      "score": 3.5
+    },
+    {
+      "source": "GitHub",
+      "title": "4lwayz/portwatch-vi - Does GTA VI run on PC yet? A live tracker of community recompilation and emulation efforts, updated",
+      "points": 7810,
+      "url": "https://github.com/4lwayz/portwatch-vi",
+      "score": 3.5
+    },
+    {
+      "source": "GitHub",
+      "title": "AFK-surf/xnulinux - XNU as a loadable kernel module inside Linux (macOS personality for arm64 Linux)",
+      "points": 4818,
+      "url": "https://github.com/AFK-surf/xnulinux",
+      "score": 3.5
+    },
+    {
+      "source": "HackerNews",
+      "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
+      "points": 509,
+      "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
+      "score": 3.02
+    },
+    {
+      "source": "HackerNews",
+      "title": "Claude and I found a dwarf planet candidate",
+      "points": 420,
+      "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+      "score": 2.87
+    }
+  ],
+  "count": 32
+}
