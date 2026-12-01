@@ -1,0 +1,111 @@
+{
+  "date": "2026-12-01",
+  "top": [
+    {
+      "source": "GitHub",
+      "title": "trustno1-coder/VIctory-NVIDIA - VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with DLS",
+      "points": 11039,
+      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA",
+      "score": 5.6
+    },
+    {
+      "source": "GitHub",
+      "title": "xcl-dev/xcl - Xbox Series compatibility layer for Windows - runs console game code natively, reimplements the cons",
+      "points": 8941,
+      "url": "https://github.com/xcl-dev/xcl",
+      "score": 5.6
+    },
+    {
+      "source": "GitHub",
+      "title": "EL4CTEO/fast-anything - Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with",
+      "points": 5157,
+      "url": "https://github.com/EL4CTEO/fast-anything",
+      "score": 5.6
+    },
+    {
+      "source": "GitHub",
+      "title": "alesha-pro/llm.asm - Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with",
+      "points": 4296,
+      "url": "https://github.com/alesha-pro/llm.asm",
+      "score": 5.6
+    },
+    {
+      "source": "HackerNews",
+      "title": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
+      "points": 849,
+      "url": "https://github.com/QuixiAI/nvdriver",
+      "score": 5.56
+    },
+    {
+      "source": "HackerNews",
+      "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
+      "points": 450,
+      "url": "https://cirg.org/statements/1/",
+      "score": 4.67
+    },
+    {
+      "source": "HackerNews",
+      "title": "CrowdGPT – A Collaboratively Trained AI",
+      "points": 382,
+      "url": "https://www.crowdgpt.net/",
+      "score": 4.48
+    },
+    {
+      "source": "HackerNews",
+      "title": "Best Buy will officially sell physical media in stores again",
+      "points": 316,
+      "url": "https://media4k.pages.dev/best-buy-will-officially-sell-physical-media-in-stores-again/",
+      "score": 4.27
+    },
+    {
+      "source": "HackerNews",
+      "title": "A Visual Guide to Agent Harnesses",
+      "points": 227,
+      "url": "https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses",
+      "score": 3.94
+    },
+    {
+      "source": "HackerNews",
+      "title": "DoorDash reduced LLM search costs by 98% without losing accuracy",
+      "points": 195,
+      "url": "https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/",
+      "score": 3.8
+    },
+    {
+      "source": "HackerNews",
+      "title": "People must remain in control of the future",
+      "points": 192,
+      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future/",
+      "score": 3.78
+    },
+    {
+      "source": "GitHub",
+      "title": "Marvisak/VIctory - An attempt at running GTA VI on PC",
+      "points": 14634,
+      "url": "https://github.com/Marvisak/VIctory",
+      "score": 3.5
+    },
+    {
+      "source": "GitHub",
+      "title": "4lwayz/portwatch-vi - Does GTA VI run on PC yet? A live tracker of community recompilation and emulation efforts, updated",
+      "points": 7968,
+      "url": "https://github.com/4lwayz/portwatch-vi",
+      "score": 3.5
+    },
+    {
+      "source": "GitHub",
+      "title": "AFK-surf/xnulinux - XNU as a loadable kernel module inside Linux (macOS personality for arm64 Linux)",
+      "points": 4878,
+      "url": "https://github.com/AFK-surf/xnulinux",
+      "score": 3.5
+    },
+    {
+      "source": "GitHub",
+      "title": "Reukix/Reloc - iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)",
+      "points": 4254,
+      "url": "https://github.com/Reukix/Reloc",
+      "score": 3.5
+    }
+  ],
+  "count": 32
+}
