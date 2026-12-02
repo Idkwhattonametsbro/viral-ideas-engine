@@ -1,109 +1,109 @@
 {
-  "date": "2026-12-01",
+  "date": "2026-12-02",
   "top": [
     {
-      "source": "GitHub",
-      "title": "trustno1-coder/VIctory-NVIDIA - VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with DLS",
-      "points": 11039,
-      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA",
+      "source": "HackerNews",
+      "title": "Amazon Ergo: A fast, cost-effective open-weights model",
+      "points": 1562,
+      "url": "https://www.aboutamazon.com/amazon-ergo",
       "score": 5.6
     },
     {
       "source": "GitHub",
       "title": "xcl-dev/xcl - Xbox Series compatibility layer for Windows - runs console game code natively, reimplements the cons",
-      "points": 8941,
+      "points": 8989,
       "url": "https://github.com/xcl-dev/xcl",
       "score": 5.6
     },
     {
       "source": "GitHub",
       "title": "EL4CTEO/fast-anything - Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with",
-      "points": 5157,
+      "points": 5427,
       "url": "https://github.com/EL4CTEO/fast-anything",
       "score": 5.6
     },
     {
       "source": "GitHub",
+      "title": "QuixiAI/nvdriver -",
+      "points": 4983,
+      "url": "https://github.com/QuixiAI/nvdriver",
+      "score": 5.6
+    },
+    {
+      "source": "GitHub",
+      "title": "nexu-io/opengame - The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Cla",
+      "points": 4793,
+      "url": "https://github.com/nexu-io/opengame",
+      "score": 5.6
+    },
+    {
+      "source": "GitHub",
       "title": "alesha-pro/llm.asm - Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with",
-      "points": 4296,
+      "points": 4710,
       "url": "https://github.com/alesha-pro/llm.asm",
       "score": 5.6
     },
     {
       "source": "HackerNews",
-      "title": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
-      "points": 849,
-      "url": "https://github.com/QuixiAI/nvdriver",
-      "score": 5.56
+      "title": "Cryptopocalypse",
+      "points": 656,
+      "url": "https://www.argmin.net/p/cryptopocalypse",
+      "score": 5.17
     },
     {
       "source": "HackerNews",
-      "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
-      "points": 450,
-      "url": "https://cirg.org/statements/1/",
-      "score": 4.67
+      "title": "Advent of Code 2026",
+      "points": 576,
+      "url": "https://adventofcode.com/",
+      "score": 4.99
     },
     {
       "source": "HackerNews",
-      "title": "CrowdGPT – A Collaboratively Trained AI",
-      "points": 382,
-      "url": "https://www.crowdgpt.net/",
-      "score": 4.48
+      "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
+      "points": 418,
+      "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
+      "score": 4.58
     },
     {
       "source": "HackerNews",
-      "title": "Best Buy will officially sell physical media in stores again",
-      "points": 316,
-      "url": "https://media4k.pages.dev/best-buy-will-officially-sell-physical-media-in-stores-again/",
-      "score": 4.27
+      "title": "ATProto's private data protocol is now in beta",
+      "points": 352,
+      "url": "https://atproto.com/blog/the-spaces-public-beta-is-now-live",
+      "score": 4.38
     },
     {
       "source": "HackerNews",
-      "title": "A Visual Guide to Agent Harnesses",
-      "points": 227,
-      "url": "https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses",
-      "score": 3.94
+      "title": "Can we stop with the vulnerability fear, uncertainty and doubt, please",
+      "points": 294,
+      "url": "https://shubs.io/can-we-stop-with-the-vulnerability-fear-uncertainty-and-doubt-please/",
+      "score": 4.19
     },
     {
       "source": "HackerNews",
-      "title": "DoorDash reduced LLM search costs by 98% without losing accuracy",
-      "points": 195,
-      "url": "https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/",
-      "score": 3.8
-    },
-    {
-      "source": "HackerNews",
-      "title": "People must remain in control of the future",
-      "points": 192,
-      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future/",
-      "score": 3.78
-    },
-    {
-      "source": "GitHub",
-      "title": "Marvisak/VIctory - An attempt at running GTA VI on PC",
-      "points": 14634,
-      "url": "https://github.com/Marvisak/VIctory",
-      "score": 3.5
+      "title": "Code-driven AI illustrations are more useful than images from image models",
+      "points": 289,
+      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+      "score": 4.17
     },
     {
       "source": "GitHub",
       "title": "4lwayz/portwatch-vi - Does GTA VI run on PC yet? A live tracker of community recompilation and emulation efforts, updated",
-      "points": 7968,
+      "points": 8123,
       "url": "https://github.com/4lwayz/portwatch-vi",
       "score": 3.5
     },
     {
       "source": "GitHub",
       "title": "AFK-surf/xnulinux - XNU as a loadable kernel module inside Linux (macOS personality for arm64 Linux)",
-      "points": 4878,
+      "points": 4977,
       "url": "https://github.com/AFK-surf/xnulinux",
       "score": 3.5
     },
     {
       "source": "GitHub",
-      "title": "Reukix/Reloc - iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)",
-      "points": 4254,
-      "url": "https://github.com/Reukix/Reloc",
+      "title": "ProjectLeonida/mandy - A continuation of Leonida, the Xbox > PC port interface for GTA VI",
+      "points": 4874,
+      "url": "https://github.com/ProjectLeonida/mandy",
       "score": 3.5
     }
   ],
