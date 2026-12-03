@@ -1,0 +1,111 @@
+{
+  "date": "2026-12-03",
+  "top": [
+    {
+      "source": "HackerNews",
+      "title": "NSA advises immediate transition to post-quantum cryptography",
+      "points": 2595,
+      "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+      "score": 5.6
+    },
+    {
+      "source": "HackerNews",
+      "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+      "points": 954,
+      "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+      "score": 5.6
+    },
+    {
+      "source": "GitHub",
+      "title": "xcl-dev/xcl - Xbox Series compatibility layer for Windows - runs console game code natively, reimplements the cons",
+      "points": 9080,
+      "url": "https://github.com/xcl-dev/xcl",
+      "score": 5.6
+    },
+    {
+      "source": "GitHub",
+      "title": "QuixiAI/nvdriver -",
+      "points": 6151,
+      "url": "https://github.com/QuixiAI/nvdriver",
+      "score": 5.6
+    },
+    {
+      "source": "GitHub",
+      "title": "EL4CTEO/fast-anything - Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with",
+      "points": 5692,
+      "url": "https://github.com/EL4CTEO/fast-anything",
+      "score": 5.6
+    },
+    {
+      "source": "GitHub",
+      "title": "alesha-pro/llm.asm - Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with",
+      "points": 5460,
+      "url": "https://github.com/alesha-pro/llm.asm",
+      "score": 5.6
+    },
+    {
+      "source": "GitHub",
+      "title": "nexu-io/opengame - The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Cla",
+      "points": 5188,
+      "url": "https://github.com/nexu-io/opengame",
+      "score": 5.6
+    },
+    {
+      "source": "HackerNews",
+      "title": "Cloudflare will be fully post-quantum in 2027",
+      "points": 479,
+      "url": "https://blog.cloudflare.com/project-quantum-leap/",
+      "score": 4.75
+    },
+    {
+      "source": "HackerNews",
+      "title": "Anatomy of an AI Kill Chain",
+      "points": 446,
+      "url": "https://ai-killchain.airwars.org",
+      "score": 4.66
+    },
+    {
+      "source": "HackerNews",
+      "title": "Bayer's 'Feed a Bee' campaign was used to fight bee protections",
+      "points": 290,
+      "url": "https://www.grilled.media/feed-a-bee/",
+      "score": 4.18
+    },
+    {
+      "source": "HackerNews",
+      "title": "Agent harnesses need their eBPF",
+      "points": 241,
+      "url": "https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/",
+      "score": 3.99
+    },
+    {
+      "source": "HackerNews",
+      "title": "I wish we’d stop talking about how we’re going to cure cancer",
+      "points": 1007,
+      "url": "https://www.science.org/content/blog-post/stop-it-just-stop-it",
+      "score": 3.5
+    },
+    {
+      "source": "GitHub",
+      "title": "4lwayz/portwatch-vi - Does GTA VI run on PC yet? A live tracker of community recompilation and emulation efforts, updated",
+      "points": 8297,
+      "url": "https://github.com/4lwayz/portwatch-vi",
+      "score": 3.5
+    },
+    {
+      "source": "GitHub",
+      "title": "AFK-surf/xnulinux - XNU as a loadable kernel module inside Linux (macOS personality for arm64 Linux)",
+      "points": 5409,
+      "url": "https://github.com/AFK-surf/xnulinux",
+      "score": 3.5
+    },
+    {
+      "source": "GitHub",
+      "title": "ProjectLeonida/mandy - A port interface for running Xbox games on PC",
+      "points": 5345,
+      "url": "https://github.com/ProjectLeonida/mandy",
+      "score": 3.5
+    }
+  ],
+  "count": 32
+}
