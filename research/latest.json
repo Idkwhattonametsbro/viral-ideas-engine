@@ -2,110 +2,110 @@
   "date": "2026-12-04",
   "top": [
     {
-      "source": "HackerNews",
-      "title": "Rex is now available to everyone",
-      "points": 939,
-      "url": "https://www.superlogical.com/updates/rex-available-to-everyone",
-      "score": 5.6
-    },
-    {
-      "source": "HackerNews",
-      "title": "Prelude 9B open European model",
-      "points": 927,
-      "url": "https://openeurollm.eu/blog/prelude-announcement",
-      "score": 5.6
-    },
-    {
-      "source": "HackerNews",
-      "title": "Cloudflare will be fully post-quantum in 2027",
-      "points": 878,
-      "url": "https://blog.cloudflare.com/project-quantum-leap/",
-      "score": 5.6
-    },
-    {
       "source": "GitHub",
       "title": "wrong-nebula/forma - A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI,",
-      "points": 6805,
+      "points": 7594,
       "url": "https://github.com/wrong-nebula/forma",
       "score": 5.6
     },
     {
       "source": "GitHub",
       "title": "EL4CTEO/fast-anything - Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with",
-      "points": 6270,
+      "points": 6434,
       "url": "https://github.com/EL4CTEO/fast-anything",
       "score": 5.6
     },
     {
       "source": "GitHub",
-      "title": "alesha-pro/llm.asm - Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with",
-      "points": 5701,
+      "title": "alesha-pro/llm.asm - Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on",
+      "points": 5825,
       "url": "https://github.com/alesha-pro/llm.asm",
       "score": 5.6
     },
     {
       "source": "GitHub",
       "title": "nexu-io/opengame - The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Cla",
-      "points": 5385,
+      "points": 5448,
       "url": "https://github.com/nexu-io/opengame",
       "score": 5.6
     },
     {
       "source": "GitHub",
       "title": "gary23w/f-ck_data_brokers - f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests t",
-      "points": 4474,
+      "points": 4550,
       "url": "https://github.com/gary23w/f-ck_data_brokers",
       "score": 5.6
     },
     {
       "source": "HackerNews",
-      "title": "How far behind are open-weight models?",
-      "points": 719,
-      "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
-      "score": 5.3
+      "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+      "points": 637,
+      "url": "https://an.dywa.ng/ecc.html",
+      "score": 5.13
     },
     {
       "source": "HackerNews",
-      "title": "I quit big tech to build with AI",
-      "points": 691,
-      "url": "https://drawsolve.com/blog/building-with-ai",
-      "score": 5.25
+      "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+      "points": 539,
+      "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
+      "score": 4.9
     },
     {
       "source": "HackerNews",
-      "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
-      "points": 527,
-      "url": "https://github.com/MiniMax-AI/MiniMax-M4",
-      "score": 4.87
+      "title": "Intellectual Debt After Generative AI",
+      "points": 416,
+      "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+      "score": 4.58
     },
     {
       "source": "HackerNews",
-      "title": "Post-quantum key exchange in Tailscale v1.106",
-      "points": 463,
-      "url": "https://tailscale.com/blog/pqc-key-exchange",
-      "score": 4.71
+      "title": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
+      "points": 302,
+      "url": "https://cleanyour.tv",
+      "score": 4.22
     },
     {
       "source": "HackerNews",
-      "title": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
-      "points": 294,
-      "url": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
-      "score": 4.19
+      "title": "An OS with no threads: The Actor Model",
+      "points": 271,
+      "url": "https://www.timdbg.com/posts/dbgos-actor-model/",
+      "score": 4.11
+    },
+    {
+      "source": "HackerNews",
+      "title": "Claude still falls for old jailbreak exploits",
+      "points": 222,
+      "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+      "score": 3.91
     },
     {
       "source": "GitHub",
       "title": "4lwayz/portwatch-vi - Does GTA VI run on PC yet? A live tracker of community recompilation and emulation efforts, updated",
-      "points": 8409,
+      "points": 8447,
       "url": "https://github.com/4lwayz/portwatch-vi",
       "score": 3.5
     },
     {
       "source": "GitHub",
       "title": "nvdriver/nvdriver -",
-      "points": 6520,
+      "points": 6646,
       "url": "https://github.com/nvdriver/nvdriver",
       "score": 3.5
+    },
+    {
+      "source": "GitHub",
+      "title": "Reukix/Reloc - iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)",
+      "points": 4841,
+      "url": "https://github.com/Reukix/Reloc",
+      "score": 3.5
+    },
+    {
+      "source": "HackerNews",
+      "title": "US banks are sharing Social Security numbers with advertising giants Reddit, X",
+      "points": 602,
+      "url": "https://www.melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit/",
+      "score": 3.16
     }
   ],
-  "count": 32
+  "count": 31
 }
