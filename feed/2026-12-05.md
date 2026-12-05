@@ -1,36 +1,32 @@
 # Viral Tech Pack · 2026-12-05
 
-**Format:** The Vocabulary Reframing · **Source topic:** The Super Game Agent ship your first 100K game with AI. Unity Unreal for 20 coding agents Cla
+**Format:** The Ad Creative Remix · **Source topic:** Mistral Vibe The coding agent for chonky codebases
 
 ---
 
 ## SCRIPT (read this in your editor)
-[HOOK] 5 words to never say in sales.
-[PAIRS - rapid fire]
-Don't say buy, instead say invest - because people people invest in value, not purchases.
-Don't say customer, instead say client - clients feel like partners, customers feel like numbers.
-Don't say cheap, instead say affordable - affordable feels smart, cheap feels risky.
-Don't say maybe, instead say absolutely - certainty closes, maybe kills.
-Don't say problem, instead say concern - concerns get solved, problems get blamed.
-[CLOSE] Your sales does not have to sound like everyone else's. Comment 'EDGE' and I will send you the full list.
-Make sure you follow - it only goes to followers.
+[HOOK - financial pain] Most people spend $4,000 testing the exact system top creators use to find the one that actually works. You can now recreate that success for free.
+[FLIP] Most people do this backwards. You just flip the equation: start with something that's already proven, then make it yours.
+[THE TOOL] Go to the exact system top creators use. Find one you like, click it, upload your logo, your product images, your colors. It rebuilds the exact same structure that's already converting.
+[VISUAL PROOF] You are pointing at a the exact system top creators use that is already making someone else money, and saying: build this, but make it mine.
+[CTA] Comment 'EDGE' and I will send you the direct link. Follow first - the system only sends it to followers.
 
 ## TITLE
-The Vocabulary That Doubles Your Conversion Rate
+Recreate A Winning Ad For Free In 5 Minutes
 
 ## CAPTION
-Words change how people feel about buying. These 7 swaps work everywhere. Comment 'EDGE' and follow for the full list.
+Stop testing from zero. Remix what already converts. Comment 'EDGE' and follow for the direct link.
 
 ## HASHTAGS
-#technews #automation #aiagents #thesupergameagents
+#technews #productivity #automation #mistralvibethecodi
 
 ## POSTING TIPS
-- Post at evening local time (19:00-21:00) for max initial engagement.
+- Keep the first 2 seconds purely the hook - no intro, no logo.
 - Reply to EVERY comment in the first hour - it doubles the algorithm push.
-- Post 4-5 times a week consistently for 4 weeks before judging anything.
+- Post at evening local time (19:00-21:00) for max initial engagement.
 
 ## THUMBNAIL IDEA
-Split screen: red X words vs green check words, big bold '7 WORDS' in the middle.
+Before/after mockup of an ad, big text 'REMAKE THIS AD - FREE' with a dollar-sign strike-through.
 
 ---
 **Keyword CTA:** comment 'EDGE' · **Voiceover file:** voiceover_2026-12-05.mp3 · **Captions:** captions_2026-12-05.srt
