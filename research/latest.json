@@ -1,111 +1,111 @@
 {
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "top": [
+    {
+      "source": "HackerNews",
+      "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+      "points": 914,
+      "url": "https://an.dywa.ng/ecc.html",
+      "score": 5.6
+    },
     {
       "source": "GitHub",
       "title": "wrong-nebula/forma - A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI,",
-      "points": 7594,
+      "points": 8546,
       "url": "https://github.com/wrong-nebula/forma",
       "score": 5.6
     },
     {
       "source": "GitHub",
-      "title": "EL4CTEO/fast-anything - Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with",
-      "points": 6434,
-      "url": "https://github.com/EL4CTEO/fast-anything",
-      "score": 5.6
-    },
-    {
-      "source": "GitHub",
       "title": "alesha-pro/llm.asm - Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on",
-      "points": 5825,
+      "points": 5940,
       "url": "https://github.com/alesha-pro/llm.asm",
       "score": 5.6
     },
     {
       "source": "GitHub",
       "title": "nexu-io/opengame - The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Cla",
-      "points": 5448,
+      "points": 5584,
       "url": "https://github.com/nexu-io/opengame",
       "score": 5.6
     },
     {
       "source": "GitHub",
       "title": "gary23w/f-ck_data_brokers - f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests t",
-      "points": 4550,
+      "points": 4627,
       "url": "https://github.com/gary23w/f-ck_data_brokers",
       "score": 5.6
     },
     {
+      "source": "GitHub",
+      "title": "mxhm11cr/WSM - Run macOS applications on your Windows desktop, with a background runtime and integrated app windows",
+      "points": 3480,
+      "url": "https://github.com/mxhm11cr/WSM",
+      "score": 5.6
+    },
+    {
       "source": "HackerNews",
-      "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+      "title": "My OpenAI Dot made a discovery without me asking",
       "points": 637,
-      "url": "https://an.dywa.ng/ecc.html",
+      "url": "https://echo.ls/dots-cwc/",
       "score": 5.13
     },
     {
       "source": "HackerNews",
-      "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
-      "points": 539,
-      "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
-      "score": 4.9
-    },
-    {
-      "source": "HackerNews",
       "title": "Intellectual Debt After Generative AI",
-      "points": 416,
+      "points": 595,
       "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
-      "score": 4.58
+      "score": 5.03
     },
     {
       "source": "HackerNews",
       "title": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
-      "points": 302,
+      "points": 537,
       "url": "https://cleanyour.tv",
-      "score": 4.22
-    },
-    {
-      "source": "HackerNews",
-      "title": "An OS with no threads: The Actor Model",
-      "points": 271,
-      "url": "https://www.timdbg.com/posts/dbgos-actor-model/",
-      "score": 4.11
+      "score": 4.9
     },
     {
       "source": "HackerNews",
       "title": "Claude still falls for old jailbreak exploits",
-      "points": 222,
+      "points": 370,
       "url": "https://spectrum.ieee.org/anthropic-ipo-security",
-      "score": 3.91
+      "score": 4.44
     },
     {
-      "source": "GitHub",
-      "title": "4lwayz/portwatch-vi - Does GTA VI run on PC yet? A live tracker of community recompilation and emulation efforts, updated",
-      "points": 8447,
-      "url": "https://github.com/4lwayz/portwatch-vi",
-      "score": 3.5
+      "source": "HackerNews",
+      "title": "An OS with no threads: The Actor Model",
+      "points": 336,
+      "url": "https://www.timdbg.com/posts/dbgos-actor-model/",
+      "score": 4.33
+    },
+    {
+      "source": "HackerNews",
+      "title": "Google Play Integrity locks out alternative operating systems",
+      "points": 287,
+      "url": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems",
+      "score": 4.17
+    },
+    {
+      "source": "HackerNews",
+      "title": "Our next chapter: Thunderbird Technologies Corporation",
+      "points": 225,
+      "url": "https://blog.thunderbird.net/2026/12/our-next-chapter-thunderbird-technologies-corporation/",
+      "score": 3.93
     },
     {
       "source": "GitHub",
       "title": "nvdriver/nvdriver -",
-      "points": 6646,
+      "points": 6792,
       "url": "https://github.com/nvdriver/nvdriver",
       "score": 3.5
     },
     {
       "source": "GitHub",
       "title": "Reukix/Reloc - iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)",
-      "points": 4841,
+      "points": 4888,
       "url": "https://github.com/Reukix/Reloc",
       "score": 3.5
-    },
-    {
-      "source": "HackerNews",
-      "title": "US banks are sharing Social Security numbers with advertising giants Reddit, X",
-      "points": 602,
-      "url": "https://www.melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit/",
-      "score": 3.16
     }
   ],
-  "count": 31
+  "count": 32
 }
