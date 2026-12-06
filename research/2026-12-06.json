@@ -1,0 +1,111 @@
+{
+  "date": "2026-12-06",
+  "top": [
+    {
+      "source": "HackerNews",
+      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "points": 1122,
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "score": 5.6
+    },
+    {
+      "source": "GitHub",
+      "title": "wrong-nebula/forma - A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI,",
+      "points": 10615,
+      "url": "https://github.com/wrong-nebula/forma",
+      "score": 5.6
+    },
+    {
+      "source": "GitHub",
+      "title": "alesha-pro/llm.asm - Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on",
+      "points": 6234,
+      "url": "https://github.com/alesha-pro/llm.asm",
+      "score": 5.6
+    },
+    {
+      "source": "GitHub",
+      "title": "nexu-io/opengame - The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Cla",
+      "points": 5738,
+      "url": "https://github.com/nexu-io/opengame",
+      "score": 5.6
+    },
+    {
+      "source": "GitHub",
+      "title": "gary23w/f-ck_data_brokers - f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests t",
+      "points": 4751,
+      "url": "https://github.com/gary23w/f-ck_data_brokers",
+      "score": 5.6
+    },
+    {
+      "source": "GitHub",
+      "title": "mxhm11cr/WSM - Run macOS applications on your Windows desktop, with a background runtime and integrated app windows",
+      "points": 4007,
+      "url": "https://github.com/mxhm11cr/WSM",
+      "score": 5.6
+    },
+    {
+      "source": "HackerNews",
+      "title": "Mistral Vibe: The coding agent for chonky codebases",
+      "points": 429,
+      "url": "https://mistral.ai/products/vibe/",
+      "score": 4.61
+    },
+    {
+      "source": "HackerNews",
+      "title": "The bitter lesson for agent memory",
+      "points": 362,
+      "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+      "score": 4.41
+    },
+    {
+      "source": "HackerNews",
+      "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
+      "points": 254,
+      "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
+      "score": 4.04
+    },
+    {
+      "source": "HackerNews",
+      "title": "DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166",
+      "points": 216,
+      "url": "https://dreamstation.systems/personal/dkimdebian.html",
+      "score": 3.89
+    },
+    {
+      "source": "HackerNews",
+      "title": "Cryptography rumors are getting more specific",
+      "points": 211,
+      "url": "https://www.johndcook.com/blog/2026/12/05/dlp-attack/",
+      "score": 3.87
+    },
+    {
+      "source": "GitHub",
+      "title": "nvdriver/nvdriver -",
+      "points": 7184,
+      "url": "https://github.com/nvdriver/nvdriver",
+      "score": 3.5
+    },
+    {
+      "source": "GitHub",
+      "title": "Reukix/Reloc - iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)",
+      "points": 4946,
+      "url": "https://github.com/Reukix/Reloc",
+      "score": 3.5
+    },
+    {
+      "source": "GitHub",
+      "title": "DeadInternetStudios/100x-engineer-skill - 100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-re",
+      "points": 4581,
+      "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
+      "score": 3.5
+    },
+    {
+      "source": "HackerNews",
+      "title": "Owls in Towels",
+      "points": 500,
+      "url": "https://owlsintowels.org/",
+      "score": 3.0
+    }
+  ],
+  "count": 32
+}
