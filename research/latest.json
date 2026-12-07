@@ -1,110 +1,110 @@
 {
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "top": [
+    {
+      "source": "HackerNews",
+      "title": "Making open-source models reliable research assistants for mathematicians",
+      "points": 939,
+      "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
+      "score": 5.6
+    },
     {
       "source": "GitHub",
       "title": "wrong-nebula/forma - A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI,",
-      "points": 11125,
+      "points": 12181,
       "url": "https://github.com/wrong-nebula/forma",
       "score": 5.6
     },
     {
       "source": "GitHub",
       "title": "alesha-pro/llm.asm - Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on",
-      "points": 6364,
+      "points": 6508,
       "url": "https://github.com/alesha-pro/llm.asm",
       "score": 5.6
     },
     {
       "source": "GitHub",
       "title": "nexu-io/opengame - The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Cla",
-      "points": 5807,
+      "points": 5982,
       "url": "https://github.com/nexu-io/opengame",
       "score": 5.6
     },
     {
       "source": "GitHub",
       "title": "gary23w/f-ck_data_brokers - f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests t",
-      "points": 4825,
+      "points": 4887,
       "url": "https://github.com/gary23w/f-ck_data_brokers",
       "score": 5.6
     },
     {
-      "source": "HackerNews",
-      "title": "Making open-source models reliable research assistants for mathematicians",
-      "points": 672,
-      "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
-      "score": 5.21
-    },
-    {
-      "source": "HackerNews",
-      "title": "LLM UI smells and how to avoid them",
-      "points": 542,
-      "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
-      "score": 4.91
+      "source": "GitHub",
+      "title": "mxhm11cr/WSM - Run macOS applications on your Windows desktop, with a background runtime and integrated app windows",
+      "points": 4790,
+      "url": "https://github.com/mxhm11cr/WSM",
+      "score": 5.6
     },
     {
       "source": "HackerNews",
       "title": "The bitter lesson for agent memory",
-      "points": 519,
+      "points": 653,
       "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
-      "score": 4.85
-    },
-    {
-      "source": "HackerNews",
-      "title": "Local models are good enough now",
-      "points": 454,
-      "url": "https://www.potluria.com/blog/local-models-are-good-enough-now",
-      "score": 4.68
+      "score": 5.16
     },
     {
       "source": "HackerNews",
       "title": "Cracking the cryptogram in a Zürich law firm's window",
-      "points": 343,
+      "points": 564,
       "url": "https://www.dogatekin.com/blog/zurich-cryptogram/",
-      "score": 4.35
+      "score": 4.96
     },
     {
       "source": "HackerNews",
-      "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
-      "points": 321,
-      "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
-      "score": 4.28
+      "title": "NSA weighing restrictions on AI-powered cryptography work",
+      "points": 371,
+      "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
+      "score": 4.44
     },
     {
       "source": "HackerNews",
-      "title": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
-      "points": 206,
-      "url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
-      "score": 3.85
+      "title": "Build a 100% Local Family Medical Companion on Mac with Google MedGemma 2",
+      "points": 186,
+      "url": "https://ashutoshai.com/showcase/guides/local-family-medical-companion",
+      "score": 3.76
+    },
+    {
+      "source": "GitHub",
+      "title": "larpcity/larp - larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit",
+      "points": 7754,
+      "url": "https://github.com/larpcity/larp",
+      "score": 3.5
     },
     {
       "source": "GitHub",
       "title": "nvdriver/nvdriver -",
-      "points": 7324,
+      "points": 7462,
       "url": "https://github.com/nvdriver/nvdriver",
       "score": 3.5
     },
     {
       "source": "GitHub",
-      "title": "gamingwithhomie/larp - larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit",
-      "points": 5472,
-      "url": "https://github.com/gamingwithhomie/larp",
-      "score": 3.5
-    },
-    {
-      "source": "GitHub",
       "title": "Reukix/Reloc - iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)",
-      "points": 4983,
+      "points": 5035,
       "url": "https://github.com/Reukix/Reloc",
       "score": 3.5
     },
     {
-      "source": "GitHub",
-      "title": "DeadInternetStudios/100x-engineer-skill - 100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-re",
-      "points": 4788,
-      "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
-      "score": 3.5
+      "source": "HackerNews",
+      "title": "Pelican Ride – a 3D ASCII pelican on a bicycle, rendered in a single <pre>",
+      "points": 567,
+      "url": "https://chetaslua.github.io/pelican-ride/",
+      "score": 3.11
+    },
+    {
+      "source": "HackerNews",
+      "title": "I randomly started caring about coconut water",
+      "points": 491,
+      "url": "https://natewooding.com/blog/how-i-randomly-started-caring-about-coconut-water.html",
+      "score": 2.99
     }
   ],
   "count": 32

@@ -1,0 +1,111 @@
+{
+  "date": "2026-12-07",
+  "top": [
+    {
+      "source": "HackerNews",
+      "title": "Making open-source models reliable research assistants for mathematicians",
+      "points": 939,
+      "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
+      "score": 5.6
+    },
+    {
+      "source": "GitHub",
+      "title": "wrong-nebula/forma - A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI,",
+      "points": 12181,
+      "url": "https://github.com/wrong-nebula/forma",
+      "score": 5.6
+    },
+    {
+      "source": "GitHub",
+      "title": "alesha-pro/llm.asm - Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on",
+      "points": 6508,
+      "url": "https://github.com/alesha-pro/llm.asm",
+      "score": 5.6
+    },
+    {
+      "source": "GitHub",
+      "title": "nexu-io/opengame - The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Cla",
+      "points": 5982,
+      "url": "https://github.com/nexu-io/opengame",
+      "score": 5.6
+    },
+    {
+      "source": "GitHub",
+      "title": "gary23w/f-ck_data_brokers - f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests t",
+      "points": 4887,
+      "url": "https://github.com/gary23w/f-ck_data_brokers",
+      "score": 5.6
+    },
+    {
+      "source": "GitHub",
+      "title": "mxhm11cr/WSM - Run macOS applications on your Windows desktop, with a background runtime and integrated app windows",
+      "points": 4790,
+      "url": "https://github.com/mxhm11cr/WSM",
+      "score": 5.6
+    },
+    {
+      "source": "HackerNews",
+      "title": "The bitter lesson for agent memory",
+      "points": 653,
+      "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+      "score": 5.16
+    },
+    {
+      "source": "HackerNews",
+      "title": "Cracking the cryptogram in a Zürich law firm's window",
+      "points": 564,
+      "url": "https://www.dogatekin.com/blog/zurich-cryptogram/",
+      "score": 4.96
+    },
+    {
+      "source": "HackerNews",
+      "title": "NSA weighing restrictions on AI-powered cryptography work",
+      "points": 371,
+      "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
+      "score": 4.44
+    },
+    {
+      "source": "HackerNews",
+      "title": "Build a 100% Local Family Medical Companion on Mac with Google MedGemma 2",
+      "points": 186,
+      "url": "https://ashutoshai.com/showcase/guides/local-family-medical-companion",
+      "score": 3.76
+    },
+    {
+      "source": "GitHub",
+      "title": "larpcity/larp - larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit",
+      "points": 7754,
+      "url": "https://github.com/larpcity/larp",
+      "score": 3.5
+    },
+    {
+      "source": "GitHub",
+      "title": "nvdriver/nvdriver -",
+      "points": 7462,
+      "url": "https://github.com/nvdriver/nvdriver",
+      "score": 3.5
+    },
+    {
+      "source": "GitHub",
+      "title": "Reukix/Reloc - iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)",
+      "points": 5035,
+      "url": "https://github.com/Reukix/Reloc",
+      "score": 3.5
+    },
+    {
+      "source": "HackerNews",
+      "title": "Pelican Ride – a 3D ASCII pelican on a bicycle, rendered in a single <pre>",
+      "points": 567,
+      "url": "https://chetaslua.github.io/pelican-ride/",
+      "score": 3.11
+    },
+    {
+      "source": "HackerNews",
+      "title": "I randomly started caring about coconut water",
+      "points": 491,
+      "url": "https://natewooding.com/blog/how-i-randomly-started-caring-about-coconut-water.html",
+      "score": 2.99
+    }
+  ],
+  "count": 32
+}
