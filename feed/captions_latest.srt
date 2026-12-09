@@ -1,35 +1,39 @@
 1
-00:00:00,000 --> 00:00:05,640
-I went from confused and overwhelmed to running it on autopilot using only Critical
+00:00:00,000 --> 00:00:05,520
+I went from confused and overwhelmed to running it on autopilot using only
 
 2
-00:00:05,820 --> 00:00:10,810
-Vulnerability Chain in TeamViewer Clients - and it took a weekend.
+00:00:05,700 --> 00:00:12,610
+fckdatabrokers.py is a free, open-source Python script that sends opt-out and deletion
 
 3
-00:00:10,990 --> 00:00:17,760
-[STEP 1] Step one: pick ONE tool in the Critical Vulnerability Chain in TeamViewer
+00:00:12,790 --> 00:00:16,320
+requests t - and it took 14 days.
 
 4
-00:00:17,940 --> 00:00:20,750
-Clients space and master it.
+00:00:16,500 --> 00:00:24,080
+[STEP 1] Step one: pick ONE tool in the fckdatabrokers.py is a free, open-source Python
 
 5
-00:00:20,930 --> 00:00:26,910
-[STEP 2] Step two: systemize the workflow so it runs without you.
+00:00:24,260 --> 00:00:29,400
+script that sends opt-out and deletion requests t space and master it.
 
 6
-00:00:27,090 --> 00:00:32,850
-[STEP 3] Step three: document the results and post the process.
+00:00:29,580 --> 00:00:34,790
+[STEP 2] Step two: systemize the workflow so it runs without you.
 
 7
-00:00:33,030 --> 00:00:36,820
-The result: a system that works while you sleep.
+00:00:34,970 --> 00:00:40,180
+[STEP 3] Step three: document the results and post the process.
 
 8
-00:00:37,000 --> 00:00:41,010
-Comment 'SYS' and I will send you the exact system.
+00:00:40,360 --> 00:00:44,390
+The result: a system that works while you sleep.
 
 9
-00:00:41,190 --> 00:00:44,650
+00:00:44,570 --> 00:00:48,480
+Comment 'EDGE' and I will send you the exact system.
+
+10
+00:00:48,660 --> 00:00:51,920
 Follow - it only goes to followers.
