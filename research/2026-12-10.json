@@ -1,0 +1,111 @@
+{
+  "date": "2026-12-10",
+  "top": [
+    {
+      "source": "HackerNews",
+      "title": "Cloudflare's forced withdrawal of 1.1.1.1 from Belgium",
+      "points": 806,
+      "url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
+      "score": 5.48
+    },
+    {
+      "source": "HackerNews",
+      "title": "Run iOS 27 as an App on Android",
+      "points": 449,
+      "url": "https://github.com/tiann/iDroid",
+      "score": 4.67
+    },
+    {
+      "source": "HackerNews",
+      "title": "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours",
+      "points": 312,
+      "url": "https://github.com/facebookresearch/universal-brain",
+      "score": 4.25
+    },
+    {
+      "source": "HackerNews",
+      "title": "Apple tests locking iPhone apps over missed device payments",
+      "points": 219,
+      "url": "https://geekspin.co/apple-tests-locking-iphone-apps-over-missed-device-payments/",
+      "score": 3.9
+    },
+    {
+      "source": "HackerNews",
+      "title": "Vevo Is Ending Operations, but the Music Videos Will Remain",
+      "points": 215,
+      "url": "https://www.rollingstone.com/music/music-news/vevo-ending-operations-music-videos-1235672327/",
+      "score": 3.89
+    },
+    {
+      "source": "HackerNews",
+      "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+      "points": 167,
+      "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+      "score": 3.67
+    },
+    {
+      "source": "HackerNews",
+      "title": "GitHub Sponsors took a $1k fee on a $1k donation",
+      "points": 2326,
+      "url": "https://hyperknot.com/blog/github-sponsors-fee-bug/",
+      "score": 3.5
+    },
+    {
+      "source": "HackerNews",
+      "title": "Danish nonprofit Facebook alternative passed its two-year user goal in two days",
+      "points": 652,
+      "url": "https://maccus.fr/en/theta-danish-social-network/",
+      "score": 3.23
+    },
+    {
+      "source": "HackerNews",
+      "title": "Olo – A whole desktop for Linux, in the spirit of BeOS",
+      "points": 540,
+      "url": "https://olo-desktop.com/",
+      "score": 3.06
+    },
+    {
+      "source": "HackerNews",
+      "title": "Surviving the RAMpocalypse: swap, zram and zswap on Linux",
+      "points": 283,
+      "url": "https://blog.bosscher.ch/posts/linux_memory_hierarchy/",
+      "score": 2.59
+    },
+    {
+      "source": "HackerNews",
+      "title": "Fortinet confirms FortiManager auth bypass exploited in the wild (CVSS 9.6)",
+      "points": 218,
+      "url": "https://www.fortiguard.com/psirt/FG-IR-26-290",
+      "score": 2.44
+    },
+    {
+      "source": "BingNews",
+      "title": "AI agents running on supercomputer dramatically accelerate the design of next-generation chips",
+      "points": 0,
+      "url": "",
+      "score": 2.08
+    },
+    {
+      "source": "BingNews",
+      "title": "Roze AI Korea Receives Commissioner of the National Fire Agency Award for AI-IoT Fire Detector",
+      "points": 0,
+      "url": "",
+      "score": 2.08
+    },
+    {
+      "source": "BingNews",
+      "title": "SoundHound AI: This Has Gone Way Too Far",
+      "points": 0,
+      "url": "",
+      "score": 2.08
+    },
+    {
+      "source": "BingNews",
+      "title": "Why The Biggest Winners Of The AI Revolution May Not Be AI Companies",
+      "points": 0,
+      "url": "",
+      "score": 2.08
+    }
+  ],
+  "count": 24
+}
