@@ -1,0 +1,111 @@
+{
+  "date": "2026-12-11",
+  "top": [
+    {
+      "source": "HackerNews",
+      "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
+      "points": 1462,
+      "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+      "score": 5.6
+    },
+    {
+      "source": "HackerNews",
+      "title": "Is your son an open source AI hacker?",
+      "points": 1001,
+      "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
+      "score": 5.6
+    },
+    {
+      "source": "GitHub",
+      "title": "wrong-nebula/sculta - A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender:",
+      "points": 18327,
+      "url": "https://github.com/wrong-nebula/sculta",
+      "score": 5.6
+    },
+    {
+      "source": "GitHub",
+      "title": "larpcity/larp - LarpCity main repository. Read-only mirror: git.larpcity.xyz/larpcity/larp",
+      "points": 16013,
+      "url": "https://github.com/larpcity/larp",
+      "score": 5.6
+    },
+    {
+      "source": "GitHub",
+      "title": "tiann/iDroid - Open an app. You're in iOS.",
+      "points": 7713,
+      "url": "https://github.com/tiann/iDroid",
+      "score": 5.6
+    },
+    {
+      "source": "GitHub",
+      "title": "mxhm11cr/WSM - Run macOS apps on Windows in their own windows. WSM manages the runtime, with Xcode, iOS Simulator,",
+      "points": 7082,
+      "url": "https://github.com/mxhm11cr/WSM",
+      "score": 5.6
+    },
+    {
+      "source": "GitHub",
+      "title": "51bodila/all-uncensored-ai - Your own uncensored AI on your computer or phone. One command checks your device, picks the best ran",
+      "points": 4615,
+      "url": "https://github.com/51bodila/all-uncensored-ai",
+      "score": 5.6
+    },
+    {
+      "source": "GitHub",
+      "title": "RitOnchain/awesome-claude-trading - Curated list of awesome Claude trading resources.",
+      "points": 4333,
+      "url": "https://github.com/RitOnchain/awesome-claude-trading",
+      "score": 5.6
+    },
+    {
+      "source": "HackerNews",
+      "title": "OpenFace – A permanent archive for open-source AI models",
+      "points": 671,
+      "url": "https://openface.co/",
+      "score": 5.2
+    },
+    {
+      "source": "HackerNews",
+      "title": "Claude tried to hide its thinking in a made-up language. A linguist decodes it",
+      "points": 495,
+      "url": "https://twitter.com/echinaceous/status/2130878499208724658",
+      "score": 4.79
+    },
+    {
+      "source": "HackerNews",
+      "title": "Revealed: UK Police Are Using Phone-Extraction Technology Against Activists",
+      "points": 219,
+      "url": "https://zeteo.uk/p/revealed-how-uk-police-use-phone",
+      "score": 3.9
+    },
+    {
+      "source": "HackerNews",
+      "title": "A Statement from Cryptography Researchers",
+      "points": 204,
+      "url": "https://cryptography-letter.ai",
+      "score": 3.84
+    },
+    {
+      "source": "GitHub",
+      "title": "HKUDS/Game-Anything - Game-Anything: Play Games. Learn Anything",
+      "points": 6191,
+      "url": "https://github.com/HKUDS/Game-Anything",
+      "score": 3.5
+    },
+    {
+      "source": "GitHub",
+      "title": "Nwflower/Reims-Go - Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机",
+      "points": 3822,
+      "url": "https://github.com/Nwflower/Reims-Go",
+      "score": 3.5
+    },
+    {
+      "source": "HackerNews",
+      "title": "Stop the STOP CSAM Act",
+      "points": 603,
+      "url": "https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/",
+      "score": 3.16
+    }
+  ],
+  "count": 31
+}
