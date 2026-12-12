@@ -1,0 +1,111 @@
+{
+  "date": "2026-12-12",
+  "top": [
+    {
+      "source": "HackerNews",
+      "title": "GPT-6.3 Astra",
+      "points": 1662,
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "score": 5.6
+    },
+    {
+      "source": "GitHub",
+      "title": "wrong-nebula/sculta - A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender:",
+      "points": 19113,
+      "url": "https://github.com/wrong-nebula/sculta",
+      "score": 5.6
+    },
+    {
+      "source": "GitHub",
+      "title": "larpcity/larp - LarpCity main repository. Read-only mirror: git.larpcity.xyz/larpcity/larp",
+      "points": 16405,
+      "url": "https://github.com/larpcity/larp",
+      "score": 5.6
+    },
+    {
+      "source": "GitHub",
+      "title": "tiann/iDroid - Open an app. You're in iOS.",
+      "points": 9778,
+      "url": "https://github.com/tiann/iDroid",
+      "score": 5.6
+    },
+    {
+      "source": "GitHub",
+      "title": "mxhm11cr/WSM - Run macOS apps on Windows in their own windows. WSM manages the runtime, with Xcode, iOS Simulator,",
+      "points": 7190,
+      "url": "https://github.com/mxhm11cr/WSM",
+      "score": 5.6
+    },
+    {
+      "source": "GitHub",
+      "title": "51bodila/all-uncensored-ai - Your own uncensored AI on your computer or phone. One command checks your device, picks the best ran",
+      "points": 5615,
+      "url": "https://github.com/51bodila/all-uncensored-ai",
+      "score": 5.6
+    },
+    {
+      "source": "GitHub",
+      "title": "RitOnchain/awesome-claude-trading - Curated list of awesome Claude trading resources.",
+      "points": 4409,
+      "url": "https://github.com/RitOnchain/awesome-claude-trading",
+      "score": 5.6
+    },
+    {
+      "source": "HackerNews",
+      "title": "Search smuggling: AI rigs its research to prove its point",
+      "points": 539,
+      "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+      "score": 4.9
+    },
+    {
+      "source": "HackerNews",
+      "title": "A Statement from Cryptography Researchers",
+      "points": 518,
+      "url": "https://cryptography-letter.ai",
+      "score": 4.85
+    },
+    {
+      "source": "HackerNews",
+      "title": "Apple Store Employees Sign Customers Up for Auto-Renewing Trial Without Consent",
+      "points": 363,
+      "url": "https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups",
+      "score": 4.42
+    },
+    {
+      "source": "HackerNews",
+      "title": "Ask HN: Technical books for learning AI?",
+      "points": 310,
+      "url": "https://news.ycombinator.com/item?id=50854831",
+      "score": 4.25
+    },
+    {
+      "source": "GitHub",
+      "title": "HKUDS/Game-Anything - Game-Anything: Play Games. Learn Anything",
+      "points": 6443,
+      "url": "https://github.com/HKUDS/Game-Anything",
+      "score": 3.5
+    },
+    {
+      "source": "GitHub",
+      "title": "skuza-oss/vodka - VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza",
+      "points": 5166,
+      "url": "https://github.com/skuza-oss/vodka",
+      "score": 3.5
+    },
+    {
+      "source": "HackerNews",
+      "title": "Portable Markdown – A PDF Alternative",
+      "points": 517,
+      "url": "https://portablemarkdown.com",
+      "score": 3.03
+    },
+    {
+      "source": "HackerNews",
+      "title": "How Diplomats See the World",
+      "points": 502,
+      "url": "https://asteriskmag.com/issues/15/how-diplomats-see-the-world",
+      "score": 3.01
+    }
+  ],
+  "count": 32
+}
