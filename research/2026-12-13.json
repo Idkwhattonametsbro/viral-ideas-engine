@@ -1,0 +1,111 @@
+{
+  "date": "2026-12-13",
+  "top": [
+    {
+      "source": "HackerNews",
+      "title": "TableTop-Beamer: Atmospheric projection mapping for tabletop board games",
+      "points": 377,
+      "url": "https://github.com/McFredward/TableTop-Beamer",
+      "score": 4.46
+    },
+    {
+      "source": "HackerNews",
+      "title": "Acorn Computers co-founder Chris Curry dies aged 80",
+      "points": 268,
+      "url": "https://www.bbc.co.uk/news/articles/cw62p1pevy79o",
+      "score": 4.1
+    },
+    {
+      "source": "HackerNews",
+      "title": "Disappearing White Christmas",
+      "points": 237,
+      "url": "https://www.adriankrebs.ch/blog/white-christmas/",
+      "score": 3.98
+    },
+    {
+      "source": "HackerNews",
+      "title": "How Diplomats See the World",
+      "points": 832,
+      "url": "https://asteriskmag.com/issues/15/how-diplomats-see-the-world",
+      "score": 3.45
+    },
+    {
+      "source": "HackerNews",
+      "title": "I found re-used images in Alzheimer's papers",
+      "points": 641,
+      "url": "https://science.caseyhandmer.com/alzheimers/",
+      "score": 3.21
+    },
+    {
+      "source": "HackerNews",
+      "title": "The abc conjecture [pdf]",
+      "points": 597,
+      "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
+      "score": 3.15
+    },
+    {
+      "source": "HackerNews",
+      "title": "The extended Riemann hypothesis",
+      "points": 441,
+      "url": "https://math.mit.edu/~drew/erh/",
+      "score": 2.9
+    },
+    {
+      "source": "HackerNews",
+      "title": "Ask HN: What are you optimistic about?",
+      "points": 428,
+      "url": "https://news.ycombinator.com/item?id=50872798",
+      "score": 2.88
+    },
+    {
+      "source": "HackerNews",
+      "title": "Cat Petting Simulator",
+      "points": 420,
+      "url": "https://pet-the-cat.pages.dev/",
+      "score": 2.87
+    },
+    {
+      "source": "HackerNews",
+      "title": "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",
+      "points": 382,
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/12/5",
+      "score": 2.8
+    },
+    {
+      "source": "HackerNews",
+      "title": "Memory safe C and C++, checked at compile time",
+      "points": 280,
+      "url": "https://safe-c-project.github.io/",
+      "score": 2.59
+    },
+    {
+      "source": "HackerNews",
+      "title": "Installing PWA just became way easier",
+      "points": 265,
+      "url": "https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/",
+      "score": 2.55
+    },
+    {
+      "source": "error",
+      "title": "reddit technology failed: HTTP Error 403: Blocked",
+      "points": 0,
+      "url": "",
+      "score": 1.6
+    },
+    {
+      "source": "error",
+      "title": "reddit artificial failed: HTTP Error 403: Blocked",
+      "points": 0,
+      "url": "",
+      "score": 1.6
+    },
+    {
+      "source": "error",
+      "title": "reddit Entrepreneur failed: HTTP Error 403: Blocked",
+      "points": 0,
+      "url": "",
+      "score": 1.6
+    }
+  ],
+  "count": 17
+}
