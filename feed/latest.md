@@ -1,32 +1,33 @@
-# Viral Tech Pack · 2026-12-14
+# Viral Tech Pack · 2026-12-15
 
-**Format:** The Ad Creative Remix · **Source topic:** Service Degradation on Microsoft 365
+**Format:** The Before/After Transformation · **Source topic:** Researcher releases iOS zero-day after no response from Apple
 
 ---
 
 ## SCRIPT (read this in your editor)
-[HOOK - financial pain] Most people spend $10,000 testing the exact system top creators use to find the one that actually works. You can now recreate that success for free.
-[FLIP] Most people do this backwards. You just flip the equation: start with something that's already proven, then make it yours.
-[THE TOOL] Go to the exact system top creators use. Find one you like, click it, upload your logo, your product images, your colors. It rebuilds the exact same structure that's already converting.
-[VISUAL PROOF] You are pointing at a the exact system top creators use that is already making someone else money, and saying: build this, but make it mine.
-[CTA] Comment 'ALPHA' and I will send you the direct link. Follow first - the system only sends it to followers.
+[HOOK] I went from confused and overwhelmed to running it on autopilot using only Researcher releases iOS zero-day after no response from Apple - and it took one month.
+[STEP 1] Step one: pick ONE tool in the Researcher releases iOS zero-day after no response from Apple space and master it.
+[STEP 2] Step two: systemize the workflow so it runs without you.
+[STEP 3] Step three: document the results and post the process.
+[RESULT] The result: a system that works while you sleep.
+[CTA] Comment 'SECRET' and I will send you the exact system. Follow - it only goes to followers.
 
 ## TITLE
-Recreate A Winning Ad For Free In 5 Minutes
+Researcher Releases Ios Zero-Day After No Response From Apple Changed Everything
 
 ## CAPTION
-Stop testing from zero. Remix what already converts. Comment 'ALPHA' and follow for the direct link.
+Systems beat motivation every time. Comment 'SECRET' and follow for the exact system.
 
 ## HASHTAGS
-#aitools #aiagents #technews #servicedegradation
+#startup #automation #technews #researcherreleases
 
 ## POSTING TIPS
-- Post at evening local time (19:00-21:00) for max initial engagement.
-- End every video with the same follow CTA so it becomes a habit for viewers.
 - Post 4-5 times a week consistently for 4 weeks before judging anything.
+- Use 3 hashtags max. More looks desperate.
+- Same 3-4 keywords in title, spoken line, and on-screen text.
 
 ## THUMBNAIL IDEA
-Before/after mockup of an ad, big text 'REMAKE THIS AD - FREE' with a dollar-sign strike-through.
+Two columns 'BEFORE chaos' vs 'AFTER system' with an arrow between.
 
 ---
-**Keyword CTA:** comment 'ALPHA' · **Voiceover file:** voiceover_2026-12-14.mp3 · **Captions:** captions_2026-12-14.srt
+**Keyword CTA:** comment 'SECRET' · **Voiceover file:** voiceover_2026-12-15.mp3 · **Captions:** captions_2026-12-15.srt
