@@ -1,33 +1,33 @@
-# Viral Tech Pack · 2026-12-15
+# Viral Tech Pack · 2026-12-16
 
-**Format:** The Before/After Transformation · **Source topic:** Researcher releases iOS zero-day after no response from Apple
+**Format:** The Industry Takedown (myth vs truth) · **Source topic:** 10 years after stop training radiologists, AI fails 81-93 of full CT reports
 
 ---
 
 ## SCRIPT (read this in your editor)
-[HOOK] I went from confused and overwhelmed to running it on autopilot using only Researcher releases iOS zero-day after no response from Apple - and it took one month.
-[STEP 1] Step one: pick ONE tool in the Researcher releases iOS zero-day after no response from Apple space and master it.
-[STEP 2] Step two: systemize the workflow so it runs without you.
-[STEP 3] Step three: document the results and post the process.
-[RESULT] The result: a system that works while you sleep.
-[CTA] Comment 'SECRET' and I will send you the exact system. Follow - it only goes to followers.
+[HOOK - contrarian] Everything you know about 10 years after stop training radiologists, AI fails 81-93 of full CT reports is wrong. Here is what actually works.
+[MYTH] Most people think it is too late to start.
+[TRUTH] The truth: the window is open exactly because 10 years after stop training radiologists, AI fails 81-93 of full CT reports is still confusing to most people.
+[WHY] Here is why this matters right now: early movers in 10 years after stop training radiologists, AI fails 81-93 of full CT reports get 10x the attention for half the effort.
+[PROOF] I have tested this. the fastest-growing accounts right now are all built on 10 years after stop training radiologists, AI fails 81-93 of full CT reports.
+[CTA] Comment 'SECRET' and I will send you the playbook. Follow so you don't miss the next one.
 
 ## TITLE
-Researcher Releases Ios Zero-Day After No Response From Apple Changed Everything
+Why 10 Years After Stop Training Radiologists, Ai Fails 81-93 Of Full Ct Reports
 
 ## CAPTION
-Systems beat motivation every time. Comment 'SECRET' and follow for the exact system.
+Most people are 2 years late on 10 years after stop training radiologists, AI fails 81-93 of full CT reports. The ones who act now win. Comment 'SECRET' and follow.
 
 ## HASHTAGS
-#startup #automation #technews #researcherreleases
+#productivity #technews #technology #10yearsafterstoptr
 
 ## POSTING TIPS
-- Post 4-5 times a week consistently for 4 weeks before judging anything.
-- Use 3 hashtags max. More looks desperate.
-- Same 3-4 keywords in title, spoken line, and on-screen text.
+- End every video with the same follow CTA so it becomes a habit for viewers.
+- Keep the first 2 seconds purely the hook - no intro, no logo.
+- Reply to EVERY comment in the first hour - it doubles the algorithm push.
 
 ## THUMBNAIL IDEA
-Two columns 'BEFORE chaos' vs 'AFTER system' with an arrow between.
+Big myth crossed out + '10 YEARS AFTER STOP TRAINING RADIOLOGISTS, AI FAILS 81-93 OF FULL CT REPORTS: THE TRUTH' in bold, light background.
 
 ---
-**Keyword CTA:** comment 'SECRET' · **Voiceover file:** voiceover_2026-12-15.mp3 · **Captions:** captions_2026-12-15.srt
+**Keyword CTA:** comment 'SECRET' · **Voiceover file:** voiceover_2026-12-16.mp3 · **Captions:** captions_2026-12-16.srt
