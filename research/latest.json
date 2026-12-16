@@ -2,107 +2,107 @@
   "date": "2026-12-16",
   "top": [
     {
-      "source": "HackerNews",
-      "title": "Researcher releases iOS zero-day after no response from Apple",
-      "points": 2329,
-      "url": "https://github.com/lostfnm/hotd0g",
-      "score": 5.6
-    },
-    {
-      "source": "GitHub",
-      "title": "tiann/iDroid - Open an app. You're in iOS.",
-      "points": 14497,
-      "url": "https://github.com/tiann/iDroid",
-      "score": 5.6
-    },
-    {
       "source": "GitHub",
       "title": "walidboulanouar/freefall - The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS th",
-      "points": 14347,
+      "points": 17880,
       "url": "https://github.com/walidboulanouar/freefall",
       "score": 5.6
     },
     {
       "source": "GitHub",
+      "title": "tiann/iDroid - Open an app. You're in iOS.",
+      "points": 14715,
+      "url": "https://github.com/tiann/iDroid",
+      "score": 5.6
+    },
+    {
+      "source": "GitHub",
       "title": "51bodila/all-uncensored-ai - Your own uncensored AI on your computer or phone. One command checks your device, picks the best ran",
-      "points": 7094,
+      "points": 7158,
       "url": "https://github.com/51bodila/all-uncensored-ai",
       "score": 5.6
     },
     {
       "source": "GitHub",
       "title": "RitOnchain/awesome-claude-trading - Curated list of awesome Claude trading resources.",
-      "points": 4659,
+      "points": 4674,
       "url": "https://github.com/RitOnchain/awesome-claude-trading",
       "score": 5.6
     },
     {
       "source": "GitHub",
       "title": "anshpay/simbox - Open-source execution fabric for mobile & Apple development: Linux x86sim/KVM/Android, outbound Mac/",
-      "points": 3540,
+      "points": 3573,
       "url": "https://github.com/anshpay/simbox",
       "score": 5.6
     },
     {
       "source": "HackerNews",
-      "title": "Go Contributions in the LLM Era",
-      "points": 469,
-      "url": "https://go.dev/blog/llm-era",
-      "score": 4.72
-    },
-    {
-      "source": "HackerNews",
-      "title": "I figured out how to handle cell phones in my classroom",
-      "points": 461,
-      "url": "https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved",
-      "score": 4.7
-    },
-    {
-      "source": "HackerNews",
-      "title": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
-      "points": 451,
-      "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
-      "score": 4.67
-    },
-    {
-      "source": "HackerNews",
-      "title": "AI was cheap until we couldn't work without it",
-      "points": 319,
-      "url": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
-      "score": 4.28
-    },
-    {
-      "source": "HackerNews",
-      "title": "AI attack tools are making margin calls on tech debt",
-      "points": 318,
-      "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
-      "score": 4.27
+      "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
+      "points": 513,
+      "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
+      "score": 4.84
     },
     {
       "source": "HackerNews",
       "title": "Volumetric clouds in WebGL 2, rendered in real time in the browser",
-      "points": 200,
+      "points": 421,
       "url": "https://cloud-lab-lovis.vercel.app",
-      "score": 3.82
+      "score": 4.59
     },
     {
       "source": "HackerNews",
-      "title": "OpenPilot 1.0",
-      "points": 967,
-      "url": "https://blog.comma.ai/openpilot1.0/",
-      "score": 3.5
+      "title": "Micron and Apple expand partnership with American-made memory",
+      "points": 382,
+      "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
+      "score": 4.48
     },
     {
       "source": "HackerNews",
-      "title": "We call upon Congress to protect open source and open-weight A.I.",
-      "points": 956,
-      "url": "https://openintelligence.foundation/protect-open-models/",
+      "title": "Opensky – Open-source alternative to OpenAI Skydive",
+      "points": 370,
+      "url": "https://github.com/saadkamal/opensky",
+      "score": 4.44
+    },
+    {
+      "source": "HackerNews",
+      "title": "Own Your Phone Initiative",
+      "points": 367,
+      "url": "https://www.ownyourphone.org/",
+      "score": 4.43
+    },
+    {
+      "source": "HackerNews",
+      "title": "Allstate has been attacked almost continuously by AI tools",
+      "points": 360,
+      "url": "https://www.allstate.com/serviceupdate",
+      "score": 4.41
+    },
+    {
+      "source": "HackerNews",
+      "title": "AI undermines decades of research on effective problem solving",
+      "points": 299,
+      "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
+      "score": 4.21
+    },
+    {
+      "source": "HackerNews",
+      "title": "Tapping Don't Allow did not stop an app from accessing camera in iOS",
+      "points": 218,
+      "url": "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/",
+      "score": 3.9
+    },
+    {
+      "source": "HackerNews",
+      "title": "The end of Anna's Archive",
+      "points": 1673,
+      "url": "https://annas-archive.gl/",
       "score": 3.5
     },
     {
       "source": "GitHub",
       "title": "skuza-oss/vodka - VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza",
-      "points": 12005,
+      "points": 12401,
       "url": "https://github.com/skuza-oss/vodka",
       "score": 3.5
     }
