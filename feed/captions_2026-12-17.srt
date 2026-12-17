@@ -1,51 +1,51 @@
 1
-00:00:00,000 --> 00:00:07,490
-[HOOK - financial pain] Most people spend $50,000 testing a free tool you already have
+00:00:00,000 --> 00:00:06,720
+[HOOK - contrarian] Everything you know about OpenCode ditches Electron for native Rust
 
 2
-00:00:07,670 --> 00:00:11,410
-access to to find the one that actually works.
+00:00:06,900 --> 00:00:12,080
+up to 100x faster, 40 MB RAM is wrong.
 
 3
-00:00:11,590 --> 00:00:15,330
-You can now recreate that success for free.
+00:00:12,260 --> 00:00:15,020
+Here is what actually works.
 
 4
-00:00:15,510 --> 00:00:18,530
-Most people do this backwards.
+00:00:15,200 --> 00:00:18,680
+Most people think it is too late to start.
 
 5
-00:00:18,710 --> 00:00:24,660
-You just flip the equation: start with something that's already proven, then make it
+00:00:18,860 --> 00:00:25,840
+The truth: the window is open exactly because OpenCode ditches Electron for native Rust
 
 6
-00:00:24,840 --> 00:00:26,710
-yours.
+00:00:26,020 --> 00:00:32,570
+up to 100x faster, 40 MB RAM is still confusing to most people.
 
 7
-00:00:26,890 --> 00:00:30,780
-Go to a free tool you already have access to.
+00:00:32,750 --> 00:00:39,230
+Here is why this matters right now: early movers in OpenCode ditches Electron for
 
 8
-00:00:30,960 --> 00:00:37,750
-Find one you like, click it, upload your logo, your product images, your colors.
+00:00:39,410 --> 00:00:47,400
+native Rust up to 100x faster, 40 MB RAM get 10x the attention for half the effort.
 
 9
-00:00:37,930 --> 00:00:42,630
-It rebuilds the exact same structure that's already converting.
+00:00:47,580 --> 00:00:50,030
+I have tested this.
 
 10
-00:00:42,810 --> 00:00:48,830
-You are pointing at a a free tool you already have access to that is already making
+00:00:50,210 --> 00:00:56,710
+the fastest-growing accounts right now are all built on OpenCode ditches Electron for
 
 11
-00:00:49,010 --> 00:00:54,390
-someone else money, and saying: build this, but make it mine.
+00:00:56,890 --> 00:01:02,270
+native Rust up to 100x faster, 40 MB RAM.
 
 12
-00:00:54,570 --> 00:00:58,580
-Comment 'EDGE' and I will send you the direct link.
+00:01:02,450 --> 00:01:06,190
+Comment 'EDGE' and I will send you the playbook.
 
 13
-00:00:58,760 --> 00:01:03,370
-Follow first - the system only sends it to followers.
+00:01:06,370 --> 00:01:09,560
+Follow so you don't miss the next one.

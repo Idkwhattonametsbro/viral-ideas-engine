@@ -4,108 +4,108 @@
     {
       "source": "HackerNews",
       "title": "Own Your Phone",
-      "points": 1204,
+      "points": 1666,
       "url": "https://www.ownyourphone.org/",
       "score": 5.6
     },
     {
-      "source": "GitHub",
-      "title": "walidboulanouar/freefall - The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS th",
-      "points": 22084,
-      "url": "https://github.com/walidboulanouar/freefall",
-      "score": 5.6
-    },
-    {
-      "source": "GitHub",
-      "title": "tiann/iDroid - Open an app. You're in iOS.",
-      "points": 15008,
-      "url": "https://github.com/tiann/iDroid",
-      "score": 5.6
-    },
-    {
-      "source": "GitHub",
-      "title": "51bodila/all-uncensored-ai - Your own uncensored AI on your computer or phone. One command checks your device, picks the best ran",
-      "points": 7209,
-      "url": "https://github.com/51bodila/all-uncensored-ai",
-      "score": 5.6
-    },
-    {
-      "source": "GitHub",
-      "title": "RitOnchain/awesome-claude-trading - Curated list of awesome Claude trading resources.",
-      "points": 4684,
-      "url": "https://github.com/RitOnchain/awesome-claude-trading",
-      "score": 5.6
-    },
-    {
-      "source": "GitHub",
-      "title": "saadkamal/opensky - The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your deskto",
-      "points": 3856,
-      "url": "https://github.com/saadkamal/opensky",
-      "score": 5.6
+      "source": "HackerNews",
+      "title": "Opus5.5 safeguards trigger when asking about Huawei GPU and local models",
+      "points": 610,
+      "url": "https://news.ycombinator.com/item?id=50933107",
+      "score": 5.07
     },
     {
       "source": "HackerNews",
-      "title": "Opensky – Open-source alternative to OpenAI Skydive",
-      "points": 518,
-      "url": "https://github.com/saadkamal/opensky",
-      "score": 4.85
+      "title": "OpenCode ditches Electron for native Rust: up to 100x faster, 40 MB RAM",
+      "points": 602,
+      "url": "https://opencode.ai/changelog/v2.6.0",
+      "score": 5.05
     },
     {
       "source": "HackerNews",
-      "title": "AI undermines decades of research on effective problem solving",
-      "points": 501,
-      "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
-      "score": 4.81
+      "title": "Ask HN: Google disabled my company's billing mail out of the blue",
+      "points": 470,
+      "url": "https://news.ycombinator.com/item?id=50936177",
+      "score": 4.72
     },
     {
       "source": "HackerNews",
-      "title": "Allstate has been attacked almost continuously by AI tools",
-      "points": 499,
-      "url": "https://www.allstate.com/serviceupdate",
-      "score": 4.8
-    },
-    {
-      "source": "HackerNews",
-      "title": "Micron and Apple expand partnership with American-made memory",
-      "points": 473,
-      "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
-      "score": 4.73
-    },
-    {
-      "source": "HackerNews",
-      "title": "Tapping Don't Allow did not stop an app from accessing camera in iOS",
-      "points": 456,
-      "url": "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/",
-      "score": 4.69
-    },
-    {
-      "source": "HackerNews",
-      "title": "Redis confirms breach: 8.4 MB of backups from 26 customer databases taken",
-      "points": 360,
-      "url": "https://redis.io/blog/security-incident-redis-development-systems-122026/",
-      "score": 4.41
+      "title": "Google suspended our whole GCP project on a suspected Gemini terms violation",
+      "points": 307,
+      "url": "https://canarics.com/blog/google-suspended-our-gcp-project",
+      "score": 4.24
     },
     {
       "source": "HackerNews",
       "title": "The end of Anna's Archive",
-      "points": 3149,
+      "points": 3812,
       "url": "https://annas-archive.gl/",
       "score": 3.5
     },
     {
       "source": "HackerNews",
       "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
-      "points": 1504,
+      "points": 2397,
       "url": "https://news.ycombinator.com/item?id=50927980",
       "score": 3.5
     },
     {
-      "source": "GitHub",
-      "title": "skuza-oss/vodka - VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza",
-      "points": 12756,
-      "url": "https://github.com/skuza-oss/vodka",
+      "source": "HackerNews",
+      "title": "Bill C-22's passage is a generational mistake",
+      "points": 894,
+      "url": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
       "score": 3.5
+    },
+    {
+      "source": "HackerNews",
+      "title": "Windscribe Is Leaving Canada",
+      "points": 824,
+      "url": "https://windscribe.com/blog/windscribe-is-leaving-canada/",
+      "score": 3.44
+    },
+    {
+      "source": "HackerNews",
+      "title": "2027 is prime year",
+      "points": 301,
+      "url": "https://community.wolfram.com/t/2027-is-prime-year/28811",
+      "score": 2.63
+    },
+    {
+      "source": "HackerNews",
+      "title": "Claude Conjectures",
+      "points": 243,
+      "url": "https://www.anthropic.com/conjectures",
+      "score": 2.5
+    },
+    {
+      "source": "HackerNews",
+      "title": "Reflections on xkcd's “Internet Friends”",
+      "points": 223,
+      "url": "https://www.standingpad.org/posts/2026/12/reflections-on-xkcd-s-internet-friends/",
+      "score": 2.45
+    },
+    {
+      "source": "BingNews",
+      "title": "Google hit with $1 billion penalty over AI features used by children",
+      "points": 0,
+      "url": "",
+      "score": 2.08
+    },
+    {
+      "source": "BingNews",
+      "title": "States sue OpenAI, other AI firms alleging they launched dangerous technology",
+      "points": 0,
+      "url": "",
+      "score": 2.08
+    },
+    {
+      "source": "BingNews",
+      "title": "Galiark unveils new deterministic AI technology designed to eliminate unpredictable decision-making that cannot ‘go rogue’",
+      "points": 0,
+      "url": "",
+      "score": 2.08
     }
   ],
-  "count": 26
+  "count": 25
 }
