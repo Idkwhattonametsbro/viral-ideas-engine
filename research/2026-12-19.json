@@ -1,0 +1,111 @@
+{
+  "date": "2026-12-19",
+  "top": [
+    {
+      "source": "GitHub",
+      "title": "walidboulanouar/freefall - The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS th",
+      "points": 31784,
+      "url": "https://github.com/walidboulanouar/freefall",
+      "score": 5.6
+    },
+    {
+      "source": "GitHub",
+      "title": "tiann/iDroid - Open an app. You're in iOS.",
+      "points": 16565,
+      "url": "https://github.com/tiann/iDroid",
+      "score": 5.6
+    },
+    {
+      "source": "GitHub",
+      "title": "51bodila/all-uncensored-ai - Your own uncensored AI on your computer or phone. One command checks your device, picks the best ran",
+      "points": 8027,
+      "url": "https://github.com/51bodila/all-uncensored-ai",
+      "score": 5.6
+    },
+    {
+      "source": "GitHub",
+      "title": "saadkamal/opensky - The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your deskto",
+      "points": 5886,
+      "url": "https://github.com/saadkamal/opensky",
+      "score": 5.6
+    },
+    {
+      "source": "GitHub",
+      "title": "ACE-Music/ACE-Music-V1-Flash - ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A loop",
+      "points": 5149,
+      "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+      "score": 5.6
+    },
+    {
+      "source": "HackerNews",
+      "title": "Expanding our safeguards on AI research",
+      "points": 497,
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "score": 4.8
+    },
+    {
+      "source": "HackerNews",
+      "title": "GPT‑Live‑1.2 with full-duplex video",
+      "points": 438,
+      "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+      "score": 4.64
+    },
+    {
+      "source": "HackerNews",
+      "title": "Anna's Archive Torrent Swarm Triage",
+      "points": 1098,
+      "url": "https://project-elyx.github.io/ATor/",
+      "score": 3.5
+    },
+    {
+      "source": "GitHub",
+      "title": "skuza-oss/vodka - VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza",
+      "points": 14306,
+      "url": "https://github.com/skuza-oss/vodka",
+      "score": 3.5
+    },
+    {
+      "source": "GitHub",
+      "title": "anthropics/rattle -",
+      "points": 13728,
+      "url": "https://github.com/anthropics/rattle",
+      "score": 3.5
+    },
+    {
+      "source": "GitHub",
+      "title": "HKUDS/Game-Anything - Game-Anything: Play Games. Learn Anything",
+      "points": 8442,
+      "url": "https://github.com/HKUDS/Game-Anything",
+      "score": 3.5
+    },
+    {
+      "source": "HackerNews",
+      "title": "Gemini Helium",
+      "points": 679,
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "score": 3.26
+    },
+    {
+      "source": "HackerNews",
+      "title": "Anthropic's Rattle Language",
+      "points": 647,
+      "url": "https://github.com/anthropics/rattle",
+      "score": 3.22
+    },
+    {
+      "source": "HackerNews",
+      "title": "Muse Glimmer 1.5",
+      "points": 513,
+      "url": "https://dev.meta.ai/models/muse-glimmer",
+      "score": 3.02
+    },
+    {
+      "source": "HackerNews",
+      "title": "Three bugs in Anthropic's verified Rattle parser",
+      "points": 458,
+      "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+      "score": 2.93
+    }
+  ],
+  "count": 32
+}
