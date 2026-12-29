@@ -2,110 +2,110 @@
   "date": "2026-12-29",
   "top": [
     {
+      "source": "HackerNews",
+      "title": "US launches airstrikes on Cuba",
+      "points": 1079,
+      "url": "https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1",
+      "score": 5.6
+    },
+    {
+      "source": "HackerNews",
+      "title": "Check if Claude Desktop's hidden device check ran on your computer",
+      "points": 962,
+      "url": "https://github.com/LayoutXML/Umber-Finch-check",
+      "score": 5.6
+    },
+    {
       "source": "GitHub",
       "title": "jonathanmuller/NoModem - LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE pho",
-      "points": 12235,
+      "points": 12289,
       "url": "https://github.com/jonathanmuller/NoModem",
       "score": 5.6
     },
     {
       "source": "GitHub",
       "title": "yetone/alma - AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
-      "points": 7665,
+      "points": 7914,
       "url": "https://github.com/yetone/alma",
       "score": 5.6
     },
     {
       "source": "GitHub",
       "title": "anomalyco/bloodshot - A code-first film studio written in Blood",
-      "points": 5883,
+      "points": 6387,
       "url": "https://github.com/anomalyco/bloodshot",
       "score": 5.6
     },
     {
       "source": "GitHub",
       "title": "Bndrwe/bob - A 3D modeling, lighting and rendering engine for AI agents. One small file, no dependencies.",
-      "points": 4604,
+      "points": 4696,
       "url": "https://github.com/Bndrwe/bob",
       "score": 5.6
     },
     {
       "source": "HackerNews",
-      "title": "US launches airstrikes on Cuba",
-      "points": 843,
-      "url": "https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1",
-      "score": 5.55
-    },
-    {
-      "source": "HackerNews",
       "title": "Linux man-pages are no longer maintained due to lack of funding",
-      "points": 508,
+      "points": 826,
       "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
-      "score": 4.82
+      "score": 5.52
     },
     {
       "source": "HackerNews",
       "title": "What will enter the public domain in 2027?",
-      "points": 239,
+      "points": 468,
       "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/",
-      "score": 3.98
+      "score": 4.72
     },
     {
       "source": "HackerNews",
-      "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
-      "points": 2837,
-      "url": "https://twitter.com/addyosmani/status/2137276318526148657",
-      "score": 3.5
-    },
-    {
-      "source": "HackerNews",
-      "title": "Anthropic is stealing researchers' work and banning their accounts?",
-      "points": 1755,
-      "url": "https://twitter.com/centendwiz/status/2137249654743941211",
-      "score": 3.5
+      "title": "OpenRouter for Uncensored Models",
+      "points": 336,
+      "url": "https://openuncensored.com",
+      "score": 4.33
     },
     {
       "source": "HackerNews",
       "title": "Time to DeClaude",
-      "points": 923,
+      "points": 1739,
       "url": "https://de-claude.net/",
       "score": 3.5
     },
     {
       "source": "GitHub",
       "title": "anthropics/rattle -",
-      "points": 34114,
+      "points": 34213,
       "url": "https://github.com/anthropics/rattle",
       "score": 3.5
     },
     {
       "source": "GitHub",
       "title": "the-shop/mitnc - MIT + No Capture License (MITNC-1.1): MIT-style permissive license excluding Controlled Groups that",
-      "points": 25823,
+      "points": 25968,
       "url": "https://github.com/the-shop/mitnc",
       "score": 3.5
     },
     {
       "source": "GitHub",
       "title": "fursonek/smooth - A bar, home panel, Start and window switcher for Windows 11, written in Rust",
-      "points": 10616,
+      "points": 11339,
       "url": "https://github.com/fursonek/smooth",
       "score": 3.5
     },
     {
       "source": "GitHub",
       "title": "21ar/open-ui - A curated collection of real-world UI interactions, motion patterns, and design guides for designers",
-      "points": 6071,
+      "points": 6234,
       "url": "https://github.com/21ar/open-ui",
       "score": 3.5
     },
     {
       "source": "HackerNews",
       "title": "Claymation with Three.js",
-      "points": 554,
+      "points": 849,
       "url": "https://github.com/fournarin/claymation",
-      "score": 3.09
+      "score": 3.47
     }
   ],
-  "count": 32
+  "count": 31
 }
