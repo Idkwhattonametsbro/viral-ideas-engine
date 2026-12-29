@@ -1,32 +1,33 @@
 # Viral Tech Pack · 2026-12-29
 
-**Format:** The Ad Creative Remix · **Source topic:** Linux man-pages are no longer maintained due to lack of funding
+**Format:** The Before/After Transformation · **Source topic:** Small, quirky, needy building language models from scratch video
 
 ---
 
 ## SCRIPT (read this in your editor)
-[HOOK - financial pain] Most people spend $4,000 testing the platform everyone is switching to to find the one that actually works. You can now recreate that success for free.
-[FLIP] Most people do this backwards. You just flip the equation: start with something that's already proven, then make it yours.
-[THE TOOL] Go to the platform everyone is switching to. Find one you like, click it, upload your logo, your product images, your colors. It rebuilds the exact same structure that's already converting.
-[VISUAL PROOF] You are pointing at a the platform everyone is switching to that is already making someone else money, and saying: build this, but make it mine.
-[CTA] Comment 'SYS' and I will send you the direct link. Follow first - the system only sends it to followers.
+[HOOK] I went from confused and overwhelmed to running it on autopilot using only Small, quirky, needy building language models from scratch video - and it took one month.
+[STEP 1] Step one: pick ONE tool in the Small, quirky, needy building language models from scratch video space and master it.
+[STEP 2] Step two: systemize the workflow so it runs without you.
+[STEP 3] Step three: document the results and post the process.
+[RESULT] The result: a system that works while you sleep.
+[CTA] Comment 'START' and I will send you the exact system. Follow - it only goes to followers.
 
 ## TITLE
-Recreate A Winning Ad For Free In 5 Minutes
+Small, Quirky, Needy Building Language Models From Scratch Video Changed Everyth
 
 ## CAPTION
-Stop testing from zero. Remix what already converts. Comment 'SYS' and follow for the direct link.
+Systems beat motivation every time. Comment 'START' and follow for the exact system.
 
 ## HASHTAGS
-#technews #productivity #aitrends #linuxmanpagesareno
+#aitools #aiagents #automation #smallquirkyneedybu
 
 ## POSTING TIPS
-- Use 3 hashtags max. More looks desperate.
-- Same 3-4 keywords in title, spoken line, and on-screen text.
 - Pin your own comment with the direct link + a question.
+- Post 4-5 times a week consistently for 4 weeks before judging anything.
+- Use 3 hashtags max. More looks desperate.
 
 ## THUMBNAIL IDEA
-Before/after mockup of an ad, big text 'REMAKE THIS AD - FREE' with a dollar-sign strike-through.
+Two columns 'BEFORE chaos' vs 'AFTER system' with an arrow between.
 
 ---
-**Keyword CTA:** comment 'SYS' · **Voiceover file:** voiceover_2026-12-29.mp3 · **Captions:** captions_2026-12-29.srt
+**Keyword CTA:** comment 'START' · **Voiceover file:** voiceover_2026-12-29.mp3 · **Captions:** captions_2026-12-29.srt
