@@ -1,0 +1,111 @@
+{
+  "date": "2027-01-02",
+  "top": [
+    {
+      "source": "HackerNews",
+      "title": "River-1-Base: 2.66T-parameter open-weight model",
+      "points": 1115,
+      "url": "https://river.ai/river-1-base",
+      "score": 5.6
+    },
+    {
+      "source": "GitHub",
+      "title": "anomalyco/bloodshot - A code-first film studio written in Blood",
+      "points": 9358,
+      "url": "https://github.com/anomalyco/bloodshot",
+      "score": 5.6
+    },
+    {
+      "source": "GitHub",
+      "title": "yetone/alma - AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
+      "points": 8666,
+      "url": "https://github.com/yetone/alma",
+      "score": 5.6
+    },
+    {
+      "source": "GitHub",
+      "title": "zhinea/tinydroid - An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual m",
+      "points": 5799,
+      "url": "https://github.com/zhinea/tinydroid",
+      "score": 5.6
+    },
+    {
+      "source": "GitHub",
+      "title": "DeadInternetStudios/wet-pixels - Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine,",
+      "points": 5701,
+      "url": "https://github.com/DeadInternetStudios/wet-pixels",
+      "score": 5.6
+    },
+    {
+      "source": "HackerNews",
+      "title": "What if the bottleneck is software demand, not supply?",
+      "points": 602,
+      "url": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/",
+      "score": 5.05
+    },
+    {
+      "source": "HackerNews",
+      "title": "Ask HN: What tools are you using to avoid AI lock in?",
+      "points": 544,
+      "url": "https://news.ycombinator.com/item?id=51147014",
+      "score": 4.91
+    },
+    {
+      "source": "HackerNews",
+      "title": "The frustrations of Show HN in the AI age",
+      "points": 388,
+      "url": "https://timjansen.id/p/feed/post/21",
+      "score": 4.49
+    },
+    {
+      "source": "HackerNews",
+      "title": "2026 in LLMs: The year of tools in a loop",
+      "points": 260,
+      "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+      "score": 4.07
+    },
+    {
+      "source": "GitHub",
+      "title": "fursonek/smooth - A bar, home panel, Start and window switcher for Windows 11, written in Rust",
+      "points": 15976,
+      "url": "https://github.com/fursonek/smooth",
+      "score": 3.5
+    },
+    {
+      "source": "GitHub",
+      "title": "21ar/open-ui - A curated collection of real-world UI interactions, motion patterns, and design guides for designers",
+      "points": 7153,
+      "url": "https://github.com/21ar/open-ui",
+      "score": 3.5
+    },
+    {
+      "source": "GitHub",
+      "title": "context-dot-dev/blood-browser - A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer",
+      "points": 6490,
+      "url": "https://github.com/context-dot-dev/blood-browser",
+      "score": 3.5
+    },
+    {
+      "source": "GitHub",
+      "title": "everettjf/PocketNT - Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with W",
+      "points": 5613,
+      "url": "https://github.com/everettjf/PocketNT",
+      "score": 3.5
+    },
+    {
+      "source": "HackerNews",
+      "title": "TRELLIS.3",
+      "points": 802,
+      "url": "https://microsoft.github.io/TRELLIS.3/",
+      "score": 3.42
+    },
+    {
+      "source": "HackerNews",
+      "title": "Stewart Brand has died",
+      "points": 514,
+      "url": "https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html",
+      "score": 3.02
+    }
+  ],
+  "count": 32
+}
